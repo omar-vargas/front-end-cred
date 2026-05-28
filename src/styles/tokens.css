@@ -1,0 +1,51 @@
+/* ═══════════════════════════════════════════════════
+   DESIGN TOKENS — Global MVM
+═══════════════════════════════════════════════════ */
+:root {
+  /* Primario */
+  --p50:  #e7e6ff;
+  --p100: #726bff;
+  --p300: #0c00ff;
+  --p500: #07009c;
+  /* Secundario */
+  --s50:  #e6fff3;
+  --s100: #6bffb9;
+  --s300: #00ff87;
+  --s500: #009c52;
+  /* Terciario */
+  --t50:  #fae6ff;
+  --t100: #e26bff;
+  --t300: #cd00ff;
+  --t500: #7d009c;
+  /* Azul oscuro */
+  --azul-dark-50:  #e8e8f0;
+  --azul-dark-100: #7777a7;
+  --azul-dark-300: #141468;
+  --azul-dark-500: #0c0c3f;
+  /* Complementarios */
+  --negro: #000000;
+  --blanco: #ffffff;
+  --rojo-aviso: #ee0000;
+  --gris-50: #fbfbfb;
+  --gris-100: #e9e9e9;
+  --gris-300: #d9d9d9;
+  --gris-500: #848484;
+  /* Semánticos */
+  --verde-300: #9bc741;
+  --rojo-300:  #ec1b5a;
+  /* Gradientes corporativos */
+  --grad-h:   linear-gradient(90deg,  #4fd3cd 3.85%, #0c00ff 50.49%, #cd00ff 100%);
+  --grad-btn: linear-gradient(135deg, #0c00ff 0%,    #cd00ff 100%);
+  /* Sombras */
+  --shadow-sm:     0 1px 1px #0c00ff1f, 0 4px 4px #0c00ff0f;
+  --shadow-md:     0 2px 2px #0c00ff14, 0 12px 12px #0c00ff0f;
+  --shadow-lg:     0 2px 2px #0c00ff14, 0 12px 12px #0c00ff0a, 0 24px 24px #0c00ff0f;
+  --shadow-lateral: 2px 2px 2px #0c00ff14, 6px 6px 6px #0c00ff12;
+  /* Tipografía */
+  --font: 'Poppins', sans-serif;
+  /* Radios */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+}

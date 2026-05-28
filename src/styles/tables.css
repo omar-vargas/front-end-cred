@@ -1,0 +1,43 @@
+.tbl-wrap {
+  background: var(--blanco); border: 1px solid var(--gris-100);
+  border-radius: var(--r-lg); overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+table { width: 100%; border-collapse: collapse; font-size: 12px; table-layout: fixed; }
+thead th {
+  font-size: 10px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: .06em; color: var(--azul-dark-100);
+  padding: 10px 14px; border-bottom: 1px solid var(--gris-100);
+  text-align: left; background: var(--gris-50);
+}
+tbody td { padding: 11px 14px; border-bottom: 1px solid var(--gris-100); vertical-align: middle; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr { transition: background .15s; }
+tbody tr:hover td { background: var(--p50); }
+
+/* Result tables */
+.rt-wrap { overflow-x: auto; border-radius: var(--r-md); border: 1.5px solid var(--gris-100); }
+.rt { width: 100%; border-collapse: collapse; font-size: 11px; }
+.rt th {
+  font-size: 9px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; color: var(--azul-dark-100);
+  padding: 8px 10px; border-bottom: 1.5px solid var(--gris-100);
+  text-align: left; background: var(--gris-50); white-space: normal;
+}
+.rt td { padding: 8px 10px; border-bottom: 1px solid var(--gris-100); vertical-align: top; line-height: 1.4; }
+.rt tr:last-child td { border-bottom: none; }
+.rt tr:hover td { background: var(--p50); }
+
+/* PERT table */
+.pert-tbl { width: 100%; border-collapse: collapse; font-size: 11px; }
+.pert-tbl th {
+  font-size: 9px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .05em; color: var(--azul-dark-100);
+  padding: 6px 9px; border-bottom: 1px solid var(--gris-100);
+  background: var(--gris-50); text-align: left; white-space: normal;
+}
+.pert-tbl td { padding: 7px 9px; border-bottom: 1px solid var(--gris-100); vertical-align: top; line-height: 1.4; }
+.pert-tbl tr:last-child td { border-bottom: none; }
+.pert-tbl tr:hover td { background: var(--p50); }
+.pert-num     { font-weight: 700; color: var(--p500); white-space: nowrap; }
+.pert-act-num { font-size: 12px; font-weight: 700; color: var(--p300); }

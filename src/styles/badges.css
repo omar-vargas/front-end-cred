@@ -1,0 +1,12 @@
+.badge {
+  display: inline-flex; align-items: center;
+  font-size: 10px; font-weight: 600; padding: 2px 9px;
+  border-radius: 999px; white-space: nowrap; letter-spacing: .02em;
+}
+.b-done { background: #edf8e7; color: #3a7d1e; }
+.b-info { background: var(--p50);  color: var(--p500); }
+.b-stop { background: #fde8ef;   color: var(--rojo-300); }
+.b-hi   { background: #fde8ef;   color: #901037; }
+.b-med  { background: #edf8e7;   color: #3a7d1e; }
+.b-lo   { background: var(--p50); color: var(--p500); }
+.b-run  { background: var(--p50); color: var(--p500); }

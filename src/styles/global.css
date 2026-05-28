@@ -1,0 +1,44 @@
+@import './tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font);
+  background: var(--gris-50);
+  color: var(--negro);
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#root { display: flex; flex-direction: column; min-height: 100vh; }
+
+/* ── Animaciones base ── */
+@keyframes pulse-dot {
+  0%,100% { opacity:1; box-shadow: 0 0 6px var(--s300); }
+  50%      { opacity:.7; box-shadow: 0 0 12px var(--s300); }
+}
+@keyframes spin      { to { transform: rotate(360deg); } }
+@keyframes blink     { 0%,100%{opacity:1} 50%{opacity:.25} }
+@keyframes fade-up   { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fade-in   { from{opacity:0} to{opacity:1} }
+@keyframes slide-in-left { from{opacity:0;transform:translateX(-28px)} to{opacity:1;transform:translateX(0)} }
+@keyframes shake     { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-6px)} 75%{transform:translateX(6px)} }
+@keyframes float-orb {
+  0%  {transform:translate(0,0)   scale(1);}
+  33% {transform:translate(30px,-20px) scale(1.08);}
+  66% {transform:translate(-20px,30px) scale(.94);}
+  100%{transform:translate(0,0)   scale(1);}
+}
+@keyframes modal-pop {
+  from{transform:scale(.9);opacity:0}
+  to  {transform:scale(1); opacity:1}
+}
+@keyframes pop-in {
+  from{transform:scale(.4);opacity:0}
+  to  {transform:scale(1); opacity:1}
+}
+@keyframes confetti-spin { to { transform: rotate(360deg); } }
+
+/* ── Utilidades ── */
+.divider { border:none; border-top:1px solid var(--gris-100); margin:1rem 0; }

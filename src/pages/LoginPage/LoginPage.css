@@ -1,0 +1,127 @@
+#s-login {
+  display: flex; flex-direction: row; flex: 1;
+  min-height: calc(100vh - 52px);
+}
+
+/* ── Panel izquierdo ── */
+.login-left {
+  flex: 1;
+  background: var(--azul-dark-500);
+  display: flex; flex-direction: column;
+  align-items: flex-start; justify-content: center;
+  padding: 4rem;
+  position: relative; overflow: hidden;
+}
+
+.login-grid-bg {
+  position: absolute; inset: 0; z-index: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.orb {
+  position: absolute; border-radius: 50%;
+  filter: blur(60px); opacity: .35;
+  animation: float-orb linear infinite;
+}
+.orb-1 { width:380px; height:380px; background:var(--p300); top:-80px;  left:-80px;  animation-duration:18s; }
+.orb-2 { width:280px; height:280px; background:var(--t300); bottom:20px; right:-60px; animation-duration:22s; animation-delay:-8s; }
+.orb-3 { width:200px; height:200px; background:#4fd3cd;     top:40%;    left:60%;    animation-duration:15s; animation-delay:-4s; }
+
+.login-brand-logo {
+  margin-bottom: 2rem;
+  animation: slide-in-left .7s ease both;
+  position: relative; z-index: 1;
+}
+.login-deco-line {
+  width: 60px; height: 4px; border-radius: 999px;
+  background: var(--grad-h); margin-bottom: 2rem;
+  animation: slide-in-left .8s ease both;
+  position: relative; z-index: 1;
+}
+.login-tagline {
+  font-size: 36px; font-weight: 700; color: var(--blanco);
+  line-height: 1.2; margin-bottom: 1rem;
+  animation: slide-in-left .8s ease .1s both;
+  position: relative; z-index: 1;
+}
+.login-tagline em {
+  font-style: normal;
+  background: var(--grad-h);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.login-sub-text {
+  font-size: 14px; font-weight: 300; color: var(--azul-dark-100);
+  line-height: 1.7; max-width: 380px;
+  animation: slide-in-left .9s ease .2s both;
+  position: relative; z-index: 1;
+}
+.login-chips {
+  display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2.5rem;
+  animation: slide-in-left 1s ease .35s both;
+  position: relative; z-index: 1;
+}
+.login-chip {
+  padding: 5px 14px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.15);
+  font-size: 11px; font-weight: 600; color: rgba(255,255,255,.7);
+  letter-spacing: .04em; background: rgba(255,255,255,.06);
+}
+
+/* ── Panel derecho — formulario ── */
+.login-right {
+  width: 420px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  padding: 2.5rem;
+  background: var(--blanco);
+}
+.login-form-wrap {
+  width: 100%; max-width: 340px;
+  animation: fade-up .7s ease .2s both;
+}
+.lf-logo-sm   { display:flex; align-items:center; gap:8px; margin-bottom:2rem; }
+.lf-brand-txt { font-size:16px; font-weight:700; color:var(--azul-dark-500); }
+.lf-title     { font-size:24px; font-weight:700; color:var(--negro); margin-bottom:4px; }
+.lf-sub       { font-size:12px; font-weight:300; color:var(--gris-500); margin-bottom:2rem; }
+
+.lf-label {
+  font-size:11px; font-weight:600; color:var(--azul-dark-300);
+  text-transform:uppercase; letter-spacing:.06em;
+  display:block; margin-bottom:5px;
+}
+.lf-input {
+  width:100%; padding:10px 14px; border-radius:var(--r-md);
+  border:1.5px solid var(--gris-300);
+  font-family:var(--font); font-size:13px; color:var(--negro);
+  transition:border-color .2s, box-shadow .2s; outline:none;
+}
+.lf-input:focus { border-color:var(--p100); box-shadow:0 0 0 3px var(--p50); }
+.lf-field { margin-bottom:1.1rem; }
+
+.lf-btn {
+  width:100%; padding:11px; border-radius:999px;
+  background:var(--p300); color:var(--blanco);
+  border:none; font-family:var(--font); font-size:14px; font-weight:600;
+  cursor:pointer; margin-top:.5rem;
+  box-shadow:0 2px 10px rgba(12,0,255,.3);
+  transition:background .2s, transform .15s, box-shadow .2s;
+  position:relative; overflow:hidden;
+}
+.lf-btn::after {
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(rgba(255,255,255,.12),rgba(255,255,255,0));
+  opacity:0; transition:opacity .2s; border-radius:999px;
+}
+.lf-btn:hover { background:var(--p500); transform:translateY(-1px); box-shadow:0 4px 18px rgba(12,0,255,.4); }
+.lf-btn:hover::after { opacity:1; }
+.lf-btn:active { transform:translateY(0); }
+
+.lf-error {
+  font-size:11px; color:var(--rojo-300); text-align:center;
+  margin-top:.5rem;
+  animation: shake .35s ease;
+}
+.lf-footer { font-size:11px; color:var(--gris-500); text-align:center; margin-top:1.5rem; }

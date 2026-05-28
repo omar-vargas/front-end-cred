@@ -1,0 +1,35 @@
+#s-wizard { display: flex; flex-direction: column; flex: 1; }
+
+.wiz-shell {
+  display: grid;
+  grid-template-columns: 216px 1fr;
+  flex: 1;
+}
+
+.wiz-body {
+  padding: 1.75rem;
+  display: flex; flex-direction: column; flex: 1;
+  background: var(--blanco);
+  overflow-y: auto;
+}
+
+.wh { font-size: 18px; font-weight: 700; color: var(--negro); margin-bottom: 3px; }
+.ws { font-size: 11px; font-weight: 300; color: var(--gris-500); margin-bottom: 1.25rem; }
+
+.wiz-actions {
+  margin-top: auto; padding-top: 1.25rem;
+  display: flex; gap: 8px; justify-content: flex-end;
+  border-top: 1px solid var(--gris-100);
+}
+
+.section-deco {
+  display: flex; align-items: center; gap: 10px; margin-bottom: .75rem;
+}
+.section-deco-line {
+  width: 20px; height: 3px; border-radius: 999px;
+  background: var(--grad-h);
+}
+.section-deco-label {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .08em; color: var(--azul-dark-100);
+}

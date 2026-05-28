@@ -1,0 +1,38 @@
+.modal-backdrop {
+  display: none; position: fixed; inset: 0; z-index: 200;
+  background: rgba(12,0,63,.45);
+  align-items: center; justify-content: center;
+  backdrop-filter: blur(2px);
+}
+.modal-backdrop.on { display: flex; }
+
+.modal {
+  background: var(--blanco); border-radius: var(--r-xl);
+  width: 440px; max-width: calc(100vw - 2rem);
+  padding: 2rem; display: flex; flex-direction: column; gap: 1rem;
+  max-height: calc(100vh - 4rem); overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  animation: modal-pop .25s cubic-bezier(.175,.885,.32,1.275);
+}
+
+.modal-title  { font-size: 17px; font-weight: 700; color: var(--negro); }
+.modal-body   { font-size: 12px; font-weight: 300; color: var(--gris-500); line-height: 1.7; }
+
+.modal-summary {
+  background: var(--gris-50); border-radius: var(--r-md);
+  padding: .9rem; font-size: 11px;
+  display: flex; flex-direction: column; gap: 6px;
+  border: 1.5px solid var(--gris-100);
+}
+.modal-row { display: flex; justify-content: space-between; gap: 8px; }
+.modal-key  { color: var(--gris-500); font-weight: 300; }
+.modal-val  { color: var(--negro); font-weight: 700; text-align: right; max-width: 240px; }
+
+.modal-actions { display: flex; gap: 8px; justify-content: flex-end; }
+
+.time-est {
+  display: flex; align-items: center; gap: 10px;
+  padding: .75rem 1rem; border-radius: var(--r-md);
+  background: var(--p50); font-size: 11px; color: var(--p500);
+  border: 1.5px solid var(--p100);
+}

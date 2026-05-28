@@ -1,0 +1,42 @@
+.exec-summary-bar {
+  background: var(--gris-50); border: 1px solid var(--gris-100);
+  border-radius: var(--r-md); padding: 10px 14px;
+  margin-bottom: 1rem; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 11px;
+}
+.exec-sum-lbl {
+  font-weight: 600; color: var(--azul-dark-100);
+  text-transform: uppercase; letter-spacing: .05em; font-size: 9px;
+}
+.exec-sum-val { font-weight: 700; color: var(--negro); margin-top: 1px; }
+.exec-sum-req { font-weight: 400; color: var(--gris-500); margin-top: 1px; font-style: italic; line-height: 1.4; }
+
+.exec-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.exec-info   { display: flex; align-items: center; gap: 12px; }
+
+.agent-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 1rem; }
+.agent-card {
+  padding: 11px 13px; border-radius: var(--r-md);
+  border: 1.5px solid var(--gris-100); background: var(--blanco);
+  transition: border-color .3s, box-shadow .3s;
+}
+.agent-card.running   { border-color: var(--p100); box-shadow: 0 0 0 3px var(--p50); }
+.agent-card.completed { border-color: #b6e48a; background: #f7fdf0; }
+.agent-name  { font-size: 12px; font-weight: 600; margin-bottom: 4px; color: var(--negro); }
+.agent-state { font-size: 10px; color: var(--gris-500); display: flex; align-items: center; gap: 4px; }
+
+.dot-live  { width:6px; height:6px; border-radius:50%; background:var(--p300); display:inline-block; animation:blink 1s step-start infinite; box-shadow:0 0 6px var(--p300); }
+.dot-done2 { width:6px; height:6px; border-radius:50%; background:var(--verde-300); display:inline-block; }
+.dot-wait  { width:6px; height:6px; border-radius:50%; background:var(--gris-300); display:inline-block; }
+
+.pbar-wrap { background:var(--gris-100); border-radius:999px; height:5px; overflow:hidden; }
+.pbar-fill { height:100%; border-radius:999px; background:var(--grad-h); transition:width .6s ease; }
+
+/* Success */
+.exec-success {
+  flex: 1; display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 1.5rem; padding: 2rem; text-align: center;
+}
+.success-ring { position: relative; display: flex; align-items: center; justify-content: center; }
+.success-ring > svg:first-child { animation: pop-in .5s cubic-bezier(.175,.885,.32,1.275) both; }
+.success-confetti { position: absolute; inset: -20px; animation: confetti-spin 8s linear infinite; }
